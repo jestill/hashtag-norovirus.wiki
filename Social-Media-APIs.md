@@ -15,19 +15,19 @@ This seems to assume developers are building non-automated APIs.
 
 ## Facebook
 
-### Graph API 
+#### Graph API 
 
 API Documentation : https://developers.facebook.com/docs/graph-api
 
 The Graph API is the primary way to get data in and out of Facebook's platform. It's a low-level HTTP-based API that you can use to query data, post new stories, manage ads, upload photos and a variety of other tasks that an app might need to do.
 
-### Public Feed API
+#### Public Feed API
 
 API : https://developers.facebook.com/docs/public_feed/
 
 The Public Feed API provides a feed of user status updates and page status updates as they are posted to Facebook. Only status updates that have their privacy set to ‘public’ are included in the feed.
 
-### Keyword Insights 
+#### Keyword Insights 
 
 API Documentation : https://developers.facebook.com/docs/keyword_insights/
 
