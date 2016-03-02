@@ -16,6 +16,11 @@ This seems to assume developers are building non-automated APIs.
 
 Graph API : https://developers.facebook.com/docs/graph-api
 
+Public Feed API: https://developers.facebook.com/docs/public_feed/
+
+Keyword Insights API: https://developers.facebook.com/docs/keyword_insights/
+
+The Keyword Insights API exposes an analysis layer on top of all Facebook posts that enables you to query aggregate, anonymous insights about people mentioning a certain term. 
 ## Google+
 
 API https://developers.google.com/+/web/api/rest/.
