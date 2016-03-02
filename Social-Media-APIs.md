@@ -14,7 +14,7 @@ This seems to assume developers are building non-automated APIs.
 
 ## Facebook
 
-Facebook has an API.
+Graph API : https://developers.facebook.com/docs/graph-api
 
 ## Google+
 
