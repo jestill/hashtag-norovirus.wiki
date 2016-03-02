@@ -1,4 +1,4 @@
-This is a document of the social media APIs.
+Some of the social media APIs that could be used to get access to social media data streams.
 
 ## Twitter
 
