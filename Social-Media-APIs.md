@@ -49,8 +49,10 @@ Had a moments API, but it is deprecated: https://developers.google.com/+/web/api
 
 Does not have a product sponsored API.
 
-Pyton API
+Python API on github that uses the GMaps api (http://mimerme.github.io/blog/2015/07/10/yikyak-api-reverse-engineering.html)
 https://github.com/bradengroom/pyak
+
+Can fake location and pull in data for that location. This could be real time stream that is parsed into a common data model.
 
 ## SnapChat
 Does not have a product-sponsored API.
