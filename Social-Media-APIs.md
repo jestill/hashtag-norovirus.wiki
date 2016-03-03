@@ -14,6 +14,10 @@ This seems to assume developers are building non-automated APIs.
 
 Sandbox limited to 500 an hour.
 
+The site uses hashtags. Images are uplaoded, along with messages.
+
+The API is limited to non-automated use.
+
 ## Facebook
 
 #### Graph API 
