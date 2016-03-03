@@ -12,6 +12,8 @@ Test Data streams - https://dev.twitter.com/streaming/public.
 APIL https://www.instagram.com/developer/.
 This seems to assume developers are building non-automated APIs.
 
+Sandbox limited to 500 an hour.
+
 ## Facebook
 
 #### Graph API 
