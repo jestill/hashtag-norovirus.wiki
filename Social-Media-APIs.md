@@ -6,7 +6,6 @@ Some of the social media APIs that could be used to get access to social media d
 Twitter APIs could provide a route to get streaming data.
 
 Test Data streams - https://dev.twitter.com/streaming/public.
-Instagram
 
 ##Instagram
 
