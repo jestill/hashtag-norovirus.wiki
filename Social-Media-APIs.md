@@ -47,5 +47,12 @@ Had a moments API, but it is deprecated: https://developers.google.com/+/web/api
 
 ## Yik Yak
 
+Does not have a product sponsored API.
+
 Pyton API
 https://github.com/bradengroom/pyak
+
+## SnapChat
+Does not have a product-sponsored API.
+
+People have built out code to https://github.com/mgp25/SC-API
