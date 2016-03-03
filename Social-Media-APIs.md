@@ -34,3 +34,8 @@ The Keyword Insights API exposes an analysis layer on top of all Facebook posts 
 ## Google+
 
 API https://developers.google.com/+/web/api/rest/.
+
+### Yik Yak
+
+Pyton API
+https://github.com/bradengroom/pyak
