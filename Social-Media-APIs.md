@@ -61,4 +61,10 @@ People have built out code to https://github.com/mgp25/SC-API
 
 Does not have an API. Does not look like it will create one.
 
+## WeChat
+
+Mostly used in China. http://dev.wechat.com/wechatapi
+
+
+
 http://www.programmableweb.com/news/whatsapp-will-not-release-public-api/2015/03/30
