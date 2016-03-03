@@ -56,3 +56,9 @@ https://github.com/bradengroom/pyak
 Does not have a product-sponsored API.
 
 People have built out code to https://github.com/mgp25/SC-API
+
+## WhatsApp
+
+Does not have an API. Does not look like it will create one.
+
+http://www.programmableweb.com/news/whatsapp-will-not-release-public-api/2015/03/30
