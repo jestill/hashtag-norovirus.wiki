@@ -70,3 +70,7 @@ http://www.programmableweb.com/news/whatsapp-will-not-release-public-api/2015/03
 ## Reddit
 
 Reddit API: https://www.reddit.com/dev/api
+
+## Tumblr API
+
+API: https://www.tumblr.com/docs/en/api/v2
