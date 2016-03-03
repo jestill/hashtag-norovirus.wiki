@@ -37,6 +37,8 @@ API https://developers.google.com/+/web/api/rest/.
 
 API Reference: https://developers.google.com/+/web/api/rest/latest/
 
+Had a moments API, but it is deprecated: https://developers.google.com/+/web/api/rest/latest/moments
+
 ## Yik Yak
 
 Pyton API
