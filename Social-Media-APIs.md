@@ -65,6 +65,8 @@ Does not have an API. Does not look like it will create one.
 
 Mostly used in China. http://dev.wechat.com/wechatapi
 
-
-
 http://www.programmableweb.com/news/whatsapp-will-not-release-public-api/2015/03/30
+
+## Reddit
+
+Reddit API: https://www.reddit.com/dev/api
